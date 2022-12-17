@@ -1,4 +1,5 @@
-I play tested with my classmate to test out my Quake level and the feedback that I got was that I needed to make the hallways bigger because it still felt to small.   
+I play tested with my classmate to test out my Quake level and the feedback that I received I found useful and plan to implement before the next play test. My big takeaways from my classmate were very helpful and gave me a chance to look at different aspects of my map from a players perspective.
+
 
 # Takeaways
 * Focus more on scaling some of the rooms downs or doing more with them to make them feel more playable. 
